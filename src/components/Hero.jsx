@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Typewriter } from 'react-simple-typewriter';
 import { styles } from "../styles";
 import { DynamicCubeMapCanvas } from "./canvas";
 
@@ -18,8 +19,18 @@ const Hero = () => {
                         Hi, I'm <span className='text-[#915EFF]'>Arsh</span>
                     </h1>
                     <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-                        Software Development Engineer <br className='sm:block hidden' />
-                        specializing in Ruby on Rails & React.
+                        <br className='sm:block hidden' />
+                        I develop <span className="text-[#915EFF]">
+                            <Typewriter
+                                words={['Websites', 'webpages', 'Web Applications', 'Full Stack Systems']}
+                                loop={0}
+                                cursor
+                                cursorStyle='_'
+                                typeSpeed={70}
+                                deleteSpeed={50}
+                                delaySpeed={1000}
+                            />
+                        </span>
                     </p>
                 </div>
             </div>

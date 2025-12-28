@@ -52,14 +52,6 @@ const technologies = [
         icon: "tailwind",
     },
     {
-        name: "Node JS",
-        icon: "nodejs",
-    },
-    {
-        name: "MongoDB",
-        icon: "mongodb",
-    },
-    {
         name: "Three JS",
         icon: "threejs",
     },
@@ -75,6 +67,39 @@ const technologies = [
         name: "docker",
         icon: "docker",
     },
+    {
+        name: "Ruby on Rails",
+        icon: "ror",
+    },
+    {
+        name: "React",
+        icon: "react",
+    },
+    {
+        name: "MySql",
+        icon: "mysql",
+    },
+    {
+        name: "Bootstrap",
+        icon: "bootstrap",
+    },
+    {
+        name: "VS Code",
+        icon: "vscode",
+    },
+    {
+        name: "Cursor AI",
+        icon: "cursorai",
+    },
+    {
+        name: "Antigravity",
+        icon: "antigravity",
+    },
+    {
+        name: "postman",
+        icon: "postman",
+    },
+
 ];
 
 const experiences = [
@@ -180,4 +205,8 @@ const projects = [
     },
 ];
 
-export { services, technologies, experiences, projects };
+const testimonials = [
+
+];
+
+export { services, technologies, experiences, projects, testimonials };

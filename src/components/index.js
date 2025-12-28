@@ -6,6 +6,7 @@ import Experience from './Experience';
 import Works from './Works';
 import Contact from './Contact';
 import Loader from './Loader';
+import Tech from './Tech';
 
 export {
     Hero,
@@ -15,5 +16,6 @@ export {
     Works,
     Contact,
     Loader,
+    Tech,
     ComputersCanvas,
 }
