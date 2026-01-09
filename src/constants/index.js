@@ -125,7 +125,7 @@ const experiences = [
         ],
     },
     {
-        title: "Frontend Intern",
+        title: "Software Engineer",
         company_name: "Code Garage",
         icon: "codegarage",
         iconBg: "#E6DEDD",
