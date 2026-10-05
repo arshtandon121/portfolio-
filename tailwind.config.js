@@ -6,23 +6,43 @@ export default {
     ],
     theme: {
         extend: {
-            colors: {
-                primary: "#030014", // Deep void black/blue
-                secondary: "#aaa6c3",
-                tertiary: "#151030", // Keeping for fallback, but will use transparent mostly
-                "black-100": "#100d25",
-                "black-200": "#090325",
-                "white-100": "#f3f3f3",
+            fontFamily: {
+                display: ["Instrument Serif", "serif"],
+                body: ["Inter", "sans-serif"],
             },
-            boxShadow: {
-                card: "0px 35px 120px -15px #211e35",
+            colors: {
+                border: "hsl(var(--border))",
+                input: "hsl(var(--input))",
+                ring: "hsl(var(--ring))",
+                background: "hsl(var(--background))",
+                foreground: "hsl(var(--foreground))",
+                primary: {
+                    DEFAULT: "hsl(var(--primary))",
+                    foreground: "hsl(var(--primary-foreground))",
+                },
+                secondary: {
+                    DEFAULT: "hsl(var(--secondary))",
+                    foreground: "hsl(var(--secondary-foreground))",
+                },
+                muted: {
+                    DEFAULT: "hsl(var(--muted))",
+                    foreground: "hsl(var(--muted-foreground))",
+                },
+                accent: {
+                    DEFAULT: "hsl(var(--accent))",
+                    foreground: "hsl(var(--accent-foreground))",
+                },
+                card: {
+                    DEFAULT: "hsl(var(--card))",
+                    foreground: "hsl(var(--card-foreground))",
+                },
+            },
+            borderRadius: {
+                lg: "var(--radius)",
             },
             screens: {
                 xs: "450px",
             },
-            // backgroundImage: {
-            //   "hero-pattern": "url('/src/assets/herobg.png')",
-            // },
         },
     },
     plugins: [],
